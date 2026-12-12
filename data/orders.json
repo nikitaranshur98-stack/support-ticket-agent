@@ -1,0 +1,59 @@
+[
+  {
+    "order_id": "1042",
+    "item": "Wireless Earbuds",
+    "amount": 1499,
+    "currency": "INR",
+    "status": "delivered",
+    "delivered_on": "2026-11-15",
+    "charges": [
+      {"amount": 1499, "date": "2026-11-10"},
+      {"amount": 1499, "date": "2026-11-10"}
+    ]
+  },
+  {
+    "order_id": "1043",
+    "item": "Cotton Kurta Set",
+    "amount": 899,
+    "currency": "INR",
+    "status": "delivered",
+    "delivered_on": "2026-11-20",
+    "charges": [{"amount": 899, "date": "2026-11-16"}]
+  },
+  {
+    "order_id": "1044",
+    "item": "Steel Water Bottle",
+    "amount": 650,
+    "currency": "INR",
+    "status": "delivered",
+    "delivered_on": "2026-09-20",
+    "charges": [{"amount": 650, "date": "2026-09-15"}]
+  },
+  {
+    "order_id": "1045",
+    "item": "Bluetooth Speaker",
+    "amount": 2299,
+    "currency": "INR",
+    "status": "shipped",
+    "delivered_on": null,
+    "charges": [{"amount": 2299, "date": "2026-11-22"}]
+  },
+  {
+    "order_id": "1046",
+    "item": "Yoga Mat",
+    "amount": 799,
+    "currency": "INR",
+    "status": "cancelled",
+    "delivered_on": null,
+    "charges": [{"amount": 799, "date": "2026-11-18"}]
+  },
+  {
+    "order_id": "1047",
+    "item": "Laptop Backpack",
+    "amount": 1799,
+    "currency": "INR",
+    "status": "delivered",
+    "delivered_on": "2026-11-02",
+    "charges": [{"amount": 1799, "date": "2026-10-28"}]
+  }
+]

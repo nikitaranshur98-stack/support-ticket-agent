@@ -1,0 +1,13 @@
+# secrets
+.env
+
+# environments and caches
+venv/
+.venv/
+__pycache__/
+.pytest_cache/
+
+# generated files
+*.db
+kb_store.json
+chroma_db/
