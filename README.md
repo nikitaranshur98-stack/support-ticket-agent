@@ -3,7 +3,7 @@
 A LangGraph workflow that triages customer support tickets, drafts replies grounded in order data and a policy knowledge base, and pauses for human approval before any refund.
 
 ## What it does
-
+![Approval inbox](docs/approval-inbox.png)
 - **Guard:** masks emails, phone numbers, and card numbers before anything is stored or sent to a model, and escalates tickets that try to give instructions to the AI.
 - **Classifier:** labels each ticket (billing, refund, technical, other) and its priority, using structured LLM output.
 - **Routing in code:** conditional edges send each ticket to the right specialist.
