@@ -40,8 +40,9 @@ def build_knowledge_base() -> int:
 
 @lru_cache(maxsize=1)
 def _load_store() -> InMemoryVectorStore:
+    if not STORE_PATH.exists():
+        build_knowledge_base()
     return InMemoryVectorStore.load(str(STORE_PATH), _embeddings())
-
 
 def search_policies(query: str, k: int = 3):
     return _load_store().similarity_search(query, k=k)
