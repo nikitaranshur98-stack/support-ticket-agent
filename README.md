@@ -1,5 +1,8 @@
 # Support Ticket Resolution Agent
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Streamlit_App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://nikita-support-agent.streamlit.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Nikita_Ranshur-38BDF8?style=for-the-badge)](https://nikitaranshur98-stack.github.io/)
+
 A LangGraph workflow that triages customer support tickets, drafts replies grounded in order data and a policy knowledge base, and pauses for human approval before any refund.
 
 ## What it does
